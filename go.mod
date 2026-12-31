@@ -1,13 +1,13 @@
 module github.com/pschichtel/cert-manager-webhook-cloudns
 
-go 1.26.0
+go 1.27.5
 
 require (
-	github.com/cert-manager/cert-manager v1.21.1
-	github.com/go-acme/lego/v4 v4.35.2
-	github.com/go-acme/lego/v5 v5.3.1
+	github.com/cert-manager/cert-manager v1.22.0
+	github.com/go-acme/lego/v5 v5.10.3
+	github.com/go-acme/lego/v5 v5.10.3
 	github.com/stretchr/testify v1.12.1
-	k8s.io/client-go v0.36.3
+	k8s.io/client-go v0.38.0
 )
 
 require (
